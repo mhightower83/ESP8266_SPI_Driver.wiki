@@ -63,7 +63,7 @@ The number of dummy bits can now be set if required.
 
  
 
-Most importantly, it now implements reading data up to 32 bits in length!
+**Most importantly, it now implements reading data up to 32 bits in length!**
 
 
 Example code snippets and function descriptors are in the README.md file and on the GitHub page.
@@ -77,7 +77,6 @@ Did some quick testing to see how the dummy registers worked in the SPI module. 
 
 If the `SPI_USR_MISO` function is NOT enabled (not reading back any data from the device), then the dummy bits will be inserted between the ADDRESS section (`0xAD`) and the DATA OUT section (`0xD0`).
 
-Screen Shot 2015-04-18 at 8.39.49 pm
 ![Screen Shot 2015-04-18 at 8.39.49 pm](https://github.com/mhightower83/ESP8266_SPI_Driver/blob/wiki/assets/Screen-Shot-2015-04-18-at-8.39.49-pm-1200x372.png)
 
  
