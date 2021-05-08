@@ -22,7 +22,7 @@ On Linux/OSX: `echo -ne ‘\xFF\xFF’ | nc 192.168.5.1 33333`
 Could easily be expanded to a project controlling relays, triacs, etc.
 
 <!-- [YouTube related link](https://www.youtube.com/watch?v=jhxlQObz1GI) -->
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/jhxlQObz1GI/0.jpg)](http://www.youtube.com/watch?v=jhxlQObz1GI)
+[![IMAGE ALT TEXT](https://img.youtube.com/vi/jhxlQObz1GI/0.jpg)](https://www.youtube.com/watch?v=jhxlQObz1GI)
 
 
 
@@ -39,7 +39,7 @@ Up to 8 of these chips can be connected to the same SPI bus (and the same Chip S
 
 ESP8266 + hardware SPI + MCP23S17 GPIO expander
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/w1QLGGXjZM/0.jpg)](http://www.youtube.com/watch?v=w1QLGGXjZM)
+[![IMAGE ALT TEXT](https://img.youtube.com/vi/w1QLGGXjZM/0.jpg)](https://www.youtube.com/watch?v=-w1QLGGXjZM)
 
 # ESP8266 Hardware SPI Driver Code UPDATE!
 
