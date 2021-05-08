@@ -21,7 +21,10 @@ On Linux/OSX: `echo -ne ‘\xFF\xFF’ | nc 192.168.5.1 33333`
 
 Could easily be expanded to a project controlling relays, triacs, etc.
 
-[YouTube related link](https://www.youtube.com/watch?v=jhxlQObz1GI)
+<!-- [YouTube related link](https://www.youtube.com/watch?v=jhxlQObz1GI) -->
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/jhxlQObz1GI/0.jpg)](http://www.youtube.com/watch?v=jhxlQObz1GI)
+
+
 
 
 # Microchip MCP23S17 SPI GPIO Expansion for the ESP8266
@@ -34,7 +37,7 @@ Finished off my MCP23S17 library yesterday and tested it tonight. Works great �
 
 Up to 8 of these chips can be connected to the same SPI bus (and the same Chip Select pin!) for a total of 128 GPIO.
 
-[YouTube related link]()
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/jhxlQObz1GI/0.jpg)](http://www.youtube.com/watch?v=jhxlQObz1GI)
 
 # ESP8266 Hardware SPI Driver Code UPDATE!
 
