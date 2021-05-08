@@ -1,7 +1,7 @@
 Extracted and reformated from decommissioned website D.av.id.[AU], [wayback link](https://web.archive.org/web/20180425205107/http://d.av.id.au:80/blog/tag/hspi/)<br/>
-It looks like site went offline after June 29, 2018<br/>
-The author was David Ogilvy known on GitHub as MetalPhreak.<br/>
-https://github.com/MetalPhreak, The last activity on Github was October 1, 2016. :disappointed: <br/>
+It looks like the site went offline after June 29, 2018<br/>
+The author was David Ogilvy known on GitHub as [MetalPhreak](https://github.com/MetalPhreak).<br/>
+His last activity on Github was October 1, 2016. :disappointed: <br/>
 YouTube channel https://www.youtube.com/user/MetalPhreakAU/videos<br/>
 
 # ESP8266 16 GPIO Output control over TCP connection using MCP23S17
