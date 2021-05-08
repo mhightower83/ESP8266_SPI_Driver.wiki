@@ -73,13 +73,13 @@ Did some quick testing to see how the dummy registers worked in the SPI module. 
 If the `SPI_USR_MISO` function is NOT enabled (not reading back any data from the device), then the dummy bits will be inserted between the ADDRESS section (`0xAD`) and the DATA OUT section (`0xD0`).
 
 Screen Shot 2015-04-18 at 8.39.49 pm
+![Screen Shot 2015-04-18 at 8.39.49 pm](https://github.com/mhightower83/ESP8266_SPI_Driver/blob/wiki/assets/Screen-Shot-2015-04-18-at-8.39.49-pm-1200x372.png)
 
  
 
 If the `SPI_USR_MISO` function IS enabled (you are reading in data), then the dummy bits are inserted after DATA OUT (D0) and before data is read in.
 
-Screen Shot 2015-04-18 at 8.37.47 pm
-
+![Screen Shot 2015-04-18 at 8.37.47 pm](https://github.com/mhightower83/ESP8266_SPI_Driver/blob/wiki/assets/Screen-Shot-2015-04-18-at-8.37.47-pm-744x231.png)
  
 
 Interesting stuff to know if you need it, seeing as how none of it is documented (until now).
@@ -339,10 +339,13 @@ WRITE_PERI_REG(SPI_CLOCK(spi_no),
 ((0x04&SPI_CLKCNT_H)<<SPI_CLKCNT_H_S)|
 ((0x02&SPI_CLKCNT_L)<<SPI_CLKCNT_L_S)); // High for 2 clocks, low for remaining 3 clocks.
 ```
+
 DS1Z_QuickPrint4
+![DS1Z_QuickPrint4](https://github.com/mhightower83/ESP8266_SPI_Driver/blob/wiki/assets/DS1Z_QuickPrint4.png)
 
 And for fun, here’s the same SPI output at 80MHz. The breadboard, jumper wires, and scope probes do a nice job of distorting the signal, but it’s still readable 🙂
 
 DS1Z_QuickPrint5
+![DS1Z_QuickPrint5](https://github.com/mhightower83/ESP8266_SPI_Driver/blob/wiki/assets/DS1Z_QuickPrint5.png)
 
  
