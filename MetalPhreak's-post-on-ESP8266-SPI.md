@@ -1,3 +1,5 @@
+> Curator Comment: I have recently been looking at the MCP23S17 and I also was studying the SPI registers of the ESP8266 and saw some of the things he has detailed in these blog posts. I never got to the point of organizing my findings. So this was a nice find, that I did not want to slip away.
+
 Extracted/Reconstructed and reformated from decommissioned website D.av.id.[AU], [wayback link](https://web.archive.org/web/20180425205107/http://d.av.id.au:80/blog/tag/hspi/)<br/>
 It looks like the site went offline after June 29, 2018<br/>
 The author David Ogilvy is known on GitHub as [MetalPhreak](https://github.com/MetalPhreak).<br/>
