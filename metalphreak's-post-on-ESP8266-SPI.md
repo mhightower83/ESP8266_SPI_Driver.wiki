@@ -1,4 +1,4 @@
-From decommissioned website D.av.id.[AU], [wayback link](https://web.archive.org/web/20180425205107/http://d.av.id.au:80/blog/tag/hspi/)
+Extracted and reformated from decommissioned website D.av.id.[AU], [wayback link](https://web.archive.org/web/20180425205107/http://d.av.id.au:80/blog/tag/hspi/)
 
 ## ESP8266 16 GPIO Output control over TCP connection using MCP23S17
 
