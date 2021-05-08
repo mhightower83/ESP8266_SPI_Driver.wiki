@@ -37,7 +37,9 @@ Finished off my MCP23S17 library yesterday and tested it tonight. Works great ðŸ
 
 Up to 8 of these chips can be connected to the same SPI bus (and the same Chip Select pin!) for a total of 128 GPIO.
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/jhxlQObz1GI/0.jpg)](http://www.youtube.com/watch?v=jhxlQObz1GI)
+ESP8266 + hardware SPI + MCP23S17 GPIO expander
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/w1QLGGXjZM/0.jpg)](http://www.youtube.com/watch?v=w1QLGGXjZM)
 
 # ESP8266 Hardware SPI Driver Code UPDATE!
 
