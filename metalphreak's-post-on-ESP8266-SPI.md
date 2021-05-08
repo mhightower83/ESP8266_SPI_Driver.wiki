@@ -51,7 +51,7 @@ The number of dummy bits can now be set if required.
 
  
 
-Most importantly, it now implements reading data up to 32bits in length!
+Most importantly, it now implements reading data up to 32 bits in length!
 
 
 Example code snippets and function descriptors are in the README.md file and on the GitHub page.
@@ -63,13 +63,13 @@ Posted on April 18, 2015 by metalphreak
 
 Did some quick testing to see how the dummy registers worked in the SPI module. It simply inserts a number of zero outputs bits into the output sequence. Could be useful if your SPI slave device needs a couple of clock cycles between sending it a command and it being ready to receive/send data.
 
-If the SPI_USR_MISO function is NOT enabled (not reading back any data from device), then the dummy bits will be inserted between the ADDRESS section (0xAD) and the DATA OUT section (0xD0).
+If the `SPI_USR_MISO` function is NOT enabled (not reading back any data from the device), then the dummy bits will be inserted between the ADDRESS section (`0xAD`) and the DATA OUT section (`0xD0`).
 
 Screen Shot 2015-04-18 at 8.39.49 pm
 
  
 
-If the SPI_USR_MISO function IS enabled (you are reading in data), then the dummy bits are inserted after DATA OUT (D0) and before data is read in.
+If the `SPI_USR_MISO` function IS enabled (you are reading in data), then the dummy bits are inserted after DATA OUT (D0) and before data is read in.
 
 Screen Shot 2015-04-18 at 8.37.47 pm
 
@@ -87,7 +87,7 @@ https://github.com/MetalPhreak/ESP8266_SPI_Driver
 Currently only supports sending data packets up to 32bits in size.
 
 You can get started pretty quick with the following code snippet. The spi_init function sets up the hardware to a predefined clock of 4MHz.
-```
+```cpp
  spi_init(HSPI);
  spi_tx8(HSPI, 0x7A); //send 8 bits of data
  spi_tx16(HSPI, 0x7A43); //send 16 bits of data
