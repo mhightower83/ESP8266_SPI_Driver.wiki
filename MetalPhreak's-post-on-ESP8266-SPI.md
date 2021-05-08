@@ -308,7 +308,7 @@ To set this, just use:
 ```cpp
 WRITE_PERI_REG(SPI_CLOCK(HSPI), SPI_CLK_EQU_SYSCLK);
 ```
-You also want to make sure bit9 is SET in the PERIPHS_IO_MUX or it won’t work:
+You also want to make sure bit9 is SET in the `PERIPHS_IO_MUX` or it won’t work:
 ```cpp
 WRITE_PERI_REG(PERIPHS_IO_MUX, 0x305); //set bit9
 ```
