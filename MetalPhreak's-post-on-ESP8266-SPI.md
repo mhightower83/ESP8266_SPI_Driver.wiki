@@ -178,13 +178,13 @@ With the `SPI_USER` register setup like I showed before, I would get `[101][1010
 
 If you just want to send ‘x’ bits of data and handle assembling the data packet yourself, you can just use the MOSI option without the command or address registers. However, this is a much cleaner way and advantageous when writing multiple data bytes in a row.
 
-MISO DATA: During this period, the MOSI line simply outputs 0, while all the data on the MISO line is clocked into the internal SPI_Wx registers. It is important to note that data in is only collected during this period. Communication is half-duplex. For an SPI EEPROM, I simply use `SPI_USR_MISO` instead of `SPI_USR_MOSI`. The COMMAND register holds the read command (100), and the ADDR register holds the address to be read.
+MISO DATA: During this period, the MOSI line simply outputs 0, while all the data on the MISO line is clocked into the internal `SPI_W`x registers. It is important to note that data in is only collected during this period. Communication is half-duplex. For an SPI EEPROM, I simply use `SPI_USR_MISO` instead of `SPI_USR_MOSI`. The COMMAND register holds the read command (100), and the ADDR register holds the address to be read.
 
 When `SPI_USR_MOSI` is enabled, output data is sourced starting from the `SPI_W0` register first, followed by W1, W2 etc. (more on controlling number of bytes sent later).
 
 When `SPI_USER_MISO` is enabled, input data is stored into the `SPI_W0` register first, followed by W1, W2 etc.
 
-Since the MISO period comes after the MOSI output, you could use the entire 16x32bit space for output data, and then overwrite it all with the input data. However, if you want to keep the output and input data intact, you can split the SPI_Wx registers into two groups of 8.
+Since the MISO period comes after the MOSI output, you could use the entire 16x32bit space for output data, and then overwrite it all with the input data. However, if you want to keep the output and input data intact, you can split the `SPI_W`x registers into two groups of 8.
 
 `SPI_USR_MOSI_HIGHPART`: enabling this means all MOSI output data is sent from `SPI_W8` through `SPI_W15`.
 
@@ -194,7 +194,7 @@ You would only enable one of these to split the storage registers between input 
 
 `SPI_USR_DUMMY`: I assume this inserts ‘x’ bits of dummy 0’s into the SPI output stream. I haven’t had a chance to test this yet, so not sure exactly where the dummy bits get inserted. Could be useful for some SPI devices.
 
-`SPI_WR_BYTE_ORDER`: By default, it sends out 8-bit (1 byte) chunks of the 32-bit SPI_Wx registers at a time. By default, it will send the lowest byte first. Use this to swap the order from highest to low. Only affects the MOSI option.
+`SPI_WR_BYTE_ORDER`: By default, it sends out 8-bit (1 byte) chunks of the 32-bit `SPI_W`x registers at a time. By default, it will send the lowest byte first. Use this to swap the order from highest to low. Only affects the MOSI option.
 
 For example, SPI_W0(HSPI) = `0xFEEDBEEF`. This would clock out as `0xEFBEEDFE` unless this byte order setting was set.
 
@@ -210,7 +210,7 @@ This is simply where you define how many bits long your MOSI, MISO, and ADDRess 
 
 `SPI_USR_ADDR_BITLEN`: maximum value of 0x1F or 31 (although the spi_register.h file suggests 0x3F, the register that holds the address is only 32bits). The actual number of bits in your address is this value + 1. Set it to 7 if you have an 8bit address, 15 for a 16bit address etc.
 
-`SPI_USR_MOSI_BITLEN`: maximum value of 0x1FF or 511. Again, this is one less than the actual number of bits. Maximum of 512bits of data is conveniently 16x 32bit registers (SPI_W0 to SPI_W15). 🙂
+`SPI_USR_MOSI_BITLEN`: maximum value of 0x1FF or 511. Again, this is one less than the actual number of bits. A maximum of 512bits of data is conveniently 16x 32bit registers (`SPI_W0` to `SPI_W15`). 🙂
 
 `SPI_USR_MISO_BITLEN`: Exactly as per above, but for MISO input data length.
 
