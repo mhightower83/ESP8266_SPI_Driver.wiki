@@ -314,7 +314,7 @@ You also want to make sure bit9 is SET in the `PERIPHS_IO_MUX` or it won’t wor
 ```cpp
 WRITE_PERI_REG(PERIPHS_IO_MUX, 0x305); //set bit9
 ```
-> Curator comment: After looking at the Arduino ESP8266 `./esp8266/libraries/SPI/SPI.cpp`, I realize his description above is for getting an 80 MHz clock. Bit 9 is not OR-ed in for other clock rates but cleared. In addition to be safe, if you need to set bit 9 at PERIPHS_IO_MUX, it would be best to read the current value of PERIPHS_IO_MUX, OR in bit 9, and then write back.
+> Curator comment: After looking at the Arduino ESP8266 `./esp8266/libraries/SPI/SPI.cpp`, I realize his description above is for getting an 80 MHz _SPI Clock_. Bit 9 is not OR-ed in for other clock rates but cleared. In addition to be safe, if you need to set bit 9 at PERIPHS_IO_MUX, it would be best to read the current value of PERIPHS_IO_MUX, OR in bit 9, and then write back.
 
 You won’t normally be touching SPI, so I’ve used HSPI hardcoded here. If you are modifying the standard `SPI.c` file, then it’d have spi_no instead of HSPI. 
 
