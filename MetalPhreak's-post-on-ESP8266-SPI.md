@@ -9,6 +9,9 @@ YouTube channel https://www.youtube.com/user/MetalPhreakAU/videos<br/>
 Looks like there is an active Twitter account https://twitter.com/metalphreak/likes?lang=en
 -->
 # Table of Contents - Reordered
+
+[Hardware SPI Clock Registers](MetalPhreak's-post-on-ESP8266-SPI#hardware-spi-clock-registers)
+
 [Hardware SPI (HSPI) Command & Data Registers](MetalPhreak's-post-on-ESP8266-SPI#hardware-spi-hspi-command--data-registers)
 * [SPI_USER](MetalPhreak's-post-on-ESP8266-SPI#spi_user)
 * [SPI_USER1](MetalPhreak's-post-on-ESP8266-SPI#spi_user1)
@@ -16,7 +19,6 @@ Looks like there is an active Twitter account https://twitter.com/metalphreak/li
 * [SPI_USER2](MetalPhreak's-post-on-ESP8266-SPI#spi_user2)
 [SPI Dummy Bits](MetalPhreak's-post-on-ESP8266-SPI#esp8266-spi-dummy-bits)
 
-[Hardware SPI Clock Registers](MetalPhreak's-post-on-ESP8266-SPI#hardware-spi-clock-registers)
 
 [ESP8266 Hardware SPI Driver Code / “Library”](MetalPhreak's-post-on-ESP8266-SPI#esp8266-hardware-spi-driver-code--library)
 
