@@ -8,6 +8,23 @@ His last activity on Github was October 1, 2016. :disappointed: <br/>
 YouTube channel https://www.youtube.com/user/MetalPhreakAU/videos<br/>
 Looks like there is an active Twitter account https://twitter.com/metalphreak/likes?lang=en
 -->
+# Table of Contents - Reordered
+[Hardware SPI (HSPI) Command & Data Registers](MetalPhreak's-post-on-ESP8266-SPI#hardware-spi-hspi-command--data-registers)
+* [SPI_USER](MetalPhreak's-post-on-ESP8266-SPI#spi_user)
+* [SPI_USER1](MetalPhreak's-post-on-ESP8266-SPI#spi_user1)
+* [SPI_ADDR](MetalPhreak's-post-on-ESP8266-SPI#spi_addr)
+* [SPI_USER2](MetalPhreak's-post-on-ESP8266-SPI#spi_user2)
+[SPI Dummy Bits](MetalPhreak's-post-on-ESP8266-SPI#esp8266-spi-dummy-bits)
+
+[Hardware SPI Clock Registers](MetalPhreak's-post-on-ESP8266-SPI#hardware-spi-clock-registers)
+
+[ESP8266 Hardware SPI Driver Code / “Library”](MetalPhreak's-post-on-ESP8266-SPI#esp8266-hardware-spi-driver-code--library)
+
+[ESP8266 Hardware SPI Driver Code UPDATE!](MetalPhreak's-post-on-ESP8266-SPI#esp8266-hardware-spi-driver-code-update)
+
+[Microchip MCP23S17 SPI GPIO Expansion for the ESP8266](MetalPhreak's-post-on-ESP8266-SPI#microchip-mcp23s17-spi-gpio-expansion-for-the-esp8266)
+
+[ESP8266 16 GPIO Output control over TCP connection using MCP23S17](MetalPhreak's-post-on-ESP8266-SPI#esp8266-16-gpio-output-control-over-tcp-connection-using-mcp23s17)
 
 # ESP8266 16 GPIO Output control over TCP connection using MCP23S17
 
